@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Safe Stride</string>
+    <string name="tap_hint">Tap anywhere or press Volume Down, then speak</string>
+</resources>

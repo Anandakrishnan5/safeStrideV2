@@ -1,0 +1,6 @@
+# Copy to local.properties (Android Studio creates sdk.dir itself). Never commit this file.
+sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+# Talking assistant (Anthropic API key). Without it everything else still works.
+llm.apiKey=YOUR_KEY_HERE
+# Optional model override
+llm.model=claude-haiku-5-5

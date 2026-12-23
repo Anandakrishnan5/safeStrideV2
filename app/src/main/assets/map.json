@@ -1,0 +1,18 @@
+{
+  "_note": "Sample map. x = metres east, y = metres north. Replace with your own department floor: one node per door, junction or landmark, and edges for walkable links.",
+  "nodes": [
+    { "id": "entrance",  "name": "main entrance",  "x": 0,  "y": 0,  "aliases": ["entrance", "front door", "main door"] },
+    { "id": "junction1", "name": "first junction", "x": 0,  "y": 12, "aliases": ["junction"] },
+    { "id": "lab",       "name": "computer lab",   "x": 10, "y": 12, "aliases": ["lab", "cse lab"] },
+    { "id": "junction2", "name": "second junction","x": 0,  "y": 25, "aliases": [] },
+    { "id": "library",   "name": "library",        "x": -8, "y": 25, "aliases": ["reading room"] },
+    { "id": "restroom",  "name": "restroom",       "x": 6,  "y": 25, "aliases": ["washroom", "toilet", "bathroom"] }
+  ],
+  "edges": [
+    ["entrance", "junction1"],
+    ["junction1", "lab"],
+    ["junction1", "junction2"],
+    ["junction2", "library"],
+    ["junction2", "restroom"]
+  ]
+}
